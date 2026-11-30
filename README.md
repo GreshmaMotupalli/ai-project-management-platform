@@ -1,4 +1,3 @@
-````markdown
 # AI-Powered Project Management & Development Platform
 
 An AI-powered full-stack project management and development platform designed to combine traditional project management features with Generative AI capabilities.
