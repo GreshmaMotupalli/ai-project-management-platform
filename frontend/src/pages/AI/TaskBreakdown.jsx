@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useParams } from "react-router-dom";
+import ProjectBreadcrumbs from "../../components/layout/ProjectBreadcrumbs";
 import {
   Alert,
   Box,
@@ -123,6 +124,7 @@ function TaskBreakdown() {
 
   return (
     <PageContainer sx={{ py: 4 }}>
+      <ProjectBreadcrumbs current="AI Task Breakdown" />
       <Stack spacing={3}>
         <Box>
           <Typography variant="h4" gutterBottom>

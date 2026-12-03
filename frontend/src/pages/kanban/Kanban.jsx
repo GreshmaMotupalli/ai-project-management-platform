@@ -20,6 +20,7 @@ import AssignmentOutlinedIcon from "@mui/icons-material/AssignmentOutlined";
 
 import taskAPI from "../../features/tasks/taskAPI";
 import PageContainer from "../../components/layout/PageContainer";
+import ProjectBreadcrumbs from "../../components/layout/ProjectBreadcrumbs";
 
 function Kanban() {
   const { projectId } = useParams();
@@ -285,6 +286,7 @@ function Kanban() {
         }}
       >
         <PageContainer>
+          <ProjectBreadcrumbs current="Kanban" />
           <Stack
             direction={{ xs: "column", sm: "row" }}
             spacing={2}

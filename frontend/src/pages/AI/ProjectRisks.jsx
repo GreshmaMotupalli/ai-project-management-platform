@@ -16,6 +16,7 @@ import CheckCircleOutlineIcon from "@mui/icons-material/CheckCircleOutlined";
 
 import PageContainer from "../../components/layout/PageContainer";
 import aiAPI from "../../api/aiAPI";
+import ProjectBreadcrumbs from "../../components/layout/ProjectBreadcrumbs";
 
 function ProjectRisks() {
   const { projectId } = useParams();
@@ -60,6 +61,7 @@ function ProjectRisks() {
 
   return (
     <PageContainer sx={{ py: 4 }}>
+      <ProjectBreadcrumbs current="Analyze Risks" />
       <Box
         sx={{
           display: "flex",

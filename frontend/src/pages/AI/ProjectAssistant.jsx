@@ -11,6 +11,7 @@ import {
 } from "@mui/material";
 import AddIcon from "@mui/icons-material/Add";
 import SendIcon from "@mui/icons-material/Send";
+import PageContainer from "../../components/layout/PageContainer";
 
 import { useParams } from "react-router-dom";
 import aiAPI from "../../api/aiAPI";
@@ -174,13 +175,18 @@ function ProjectAssistant() {
   };
 
   return (
-    <Box
-      sx={{
-        display: "flex",
-        height: "calc(100vh - 120px)",
-        gap: 2,
-      }}
-    >
+    <PageContainer
+  sx={{
+    display: "flex",
+    flexDirection: "column",
+    height: "100vh",
+    boxSizing: "border-box",
+    py: 3,
+  }}
+>
+  <ProjectBreadcrumbs current="AI Project Assistant" />
+
+  <Box sx={{ display: "flex", flex: 1, minHeight: 0, gap: 2 }}>
       {/* ==================================================
           SIDEBAR
           ================================================== */}
@@ -455,7 +461,8 @@ function ProjectAssistant() {
           </Stack>
         </Box>
       </Paper>
-    </Box>
+     </Box>
+</PageContainer>
   );
 }
 

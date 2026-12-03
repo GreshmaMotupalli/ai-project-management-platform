@@ -16,6 +16,7 @@ import PendingActionsIcon from "@mui/icons-material/PendingActions";
 import AssignmentOutlinedIcon from "@mui/icons-material/AssignmentOutlined";
 
 import PageContainer from "../../components/layout/PageContainer";
+import ProjectBreadcrumbs from "../../components/layout/ProjectBreadcrumbs";
 import aiAPI from "../../api/aiAPI";
 
 function ProjectSummary() {
@@ -49,6 +50,7 @@ function ProjectSummary() {
 
   return (
     <PageContainer sx={{ py: 4 }}>
+      <ProjectBreadcrumbs current="Project Summarize" />
       {/* Header */}
       <Box
         sx={{
